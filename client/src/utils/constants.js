@@ -1,92 +1,169 @@
-// Personal Data
+// ─── Personal Data ───────────────────────────────────────────────────────────
 export const PERSONAL_DATA = {
   name: 'Aryan Tiwari',
-  title: 'Software Developer',
+  title: 'Full-Stack Engineer & AI Researcher',
   email: 'aaryan.tiwari54@gmail.com',
   phone: '+91-8318574536',
-  tagline: 'Designing Interfaces. Engineering Experiences. Built with Craft.',
-  summary: 'Highly driven Software Developer proficient in MERN stack, backend engineering, AI fundamentals, and distributed web systems. Strong experience in building scalable full-stack applications, managing technical teams, and integrating secure blockchain + Web3 components. Passionate about designing robust systems, solving complex problems, and delivering production-grade software—actively seeking opportunities at Microsoft and Amazon to contribute to high-impact engineering work.',
+  tagline: 'Building systems that ship.',
+  tagline2: 'Explaining AI that matters.',
+  summary: 'Final-year CS student at SRMIST Delhi-NCR building full-stack systems and AI-powered applications. Led development of Chitkaar — a complaint management platform deployed for an NGO with 50–100 active users on AWS with JWT/RBAC. Research focuses on Explainable IDS using CNN-LSTM with SHAP and LIME for zero-day attack detection. Campus Mantri at GeeksforGeeks and Chairperson of the GFG chapter — organized Code Wizards 2.0, a 24-hour national AI hackathon for 100+ developers. Open to SDE internship and full-time roles.',
   github: 'primexshade',
   leetcode: 'primexshade',
   resumePath: '/resume/Aryan_Tiwari.pdf',
   profileImage: '/images/profile.jpg',
   socialLinks: {
     github: 'https://github.com/primexshade',
-    linkedin: 'https://www.linkedin.com/in/aryan-tiwari-shade',
+    linkedin: 'https://www.linkedin.com/in/aryan-tiwari-dev',
     leetcode: 'https://leetcode.com/u/primexshade/',
   }
 }
 
-// Skills from Resume
+// ─── Skills ──────────────────────────────────────────────────────────────────
 export const SKILLS = {
-  languages: ['JavaScript', 'Java', 'C++', 'SQL', 'HTML5', 'CSS3'],
-  frameworks: ['Node.js', 'Express.js', 'React.js', 'Bootstrap', 'Tailwind'],
-  databases: ['MongoDB', 'SQL'],
-  tools: ['Git', 'Firebase']
+  languages: ['JavaScript', 'Python', 'Java', 'C++', 'SQL', 'HTML5', 'CSS3', 'Solidity'],
+  frameworks: ['React.js', 'Node.js', 'Express.js', 'Tailwind', 'Bootstrap', 'Socket.io'],
+  databases: ['MongoDB', 'SQL', 'Firebase'],
+  tools: ['AWS', 'Docker', 'Git', 'JWT', 'Postman', 'Vite', 'Vercel'],
+  ai: ['Python (ML)', 'CNN-LSTM', 'SHAP', 'LIME', 'Scikit-learn', 'Pandas']
 }
 
-// Experience from Resume
+// ─── Experience ───────────────────────────────────────────────────────────────
 export const EXPERIENCE = [
   {
-    title: 'Full Stack Developer',
-    company: 'Freelance & Academic Projects',
-    period: '2023 — Present',
+    title: 'Chairperson & Campus Mantri',
+    company: 'GeeksforGeeks — SRMIST Delhi-NCR Chapter',
+    period: 'Jul 2025 — Present',
     description: [
-      'Designed and deployed end-to-end MERN applications emphasizing scalability and clean backend architecture.',
-      'Worked with REST APIs, authentication, JWT-based security, and Socket.io real-time communication.',
-      'Collaborated with frontend teams to implement UI/UX-optimized features using React + Tailwind.'
+      'Lead GFG chapter as Chairperson — managing community of 200+ student developers, core team of 12, and institutional partnerships.',
+      'Organized Code Wizards 2.0 — 24-hour national AI/GenAI hackathon (Apr 2026) with 100+ participants, full event ownership from logistics to keynote outreach.',
+      'Spearheaded AeroChain — blockchain hackathon focused on Solidity smart contracts for aviation maintenance; authored problem sets, judge guide, and mentor handbook.',
+    ]
+  },
+  {
+    title: 'Creative Team Lead',
+    company: 'Computer Society of India — SRMIST NCR',
+    period: 'Jan 2025 — Apr 2025',
+    description: [
+      'Led creative team for CSI chapter — owned visual identity, design assets, and event branding for 4-month tenure.',
+      'Produced all digital collateral across social media and print for chapter events.',
     ]
   }
 ]
 
-// Projects from Resume
+// ─── Projects ────────────────────────────────────────────────────────────────
 export const FEATURED_PROJECTS = [
+  {
+    title: 'Chitkaar',
+    tech: 'MERN + AWS + JWT/RBAC',
+    year: '2026',
+    type: 'app',
+    github: 'https://github.com/primexshade/chitkaar',
+    description: [
+      'Complaint management platform deployed for an NGO — actively used by 50–100 real users.',
+      'Secure JWT authentication with role-based access control for citizens, NGO staff, and administrators.',
+      'MongoDB schemas and REST APIs for complaint lifecycle, status transitions, and resolution workflows — backend on AWS.',
+    ],
+    tags: ['Node.js', 'Express', 'MongoDB', 'React.js', 'JWT', 'AWS', 'REST API']
+  },
+  {
+    title: 'Explainable IDS — Zero-Day Detection',
+    tech: 'CNN-LSTM + SHAP + LIME',
+    year: '2025',
+    type: 'research',
+    github: 'private',
+    description: [
+      'Hybrid CNN-LSTM model for zero-day cyberattack detection — benchmarked on CICIDS2017 and UNSW-NB15 datasets.',
+      'SHAP and LIME explainability layers make every model decision transparent and auditable.',
+      'Final-year research project under Dr. M. Pushpalatha — targeting IEEE/Springer publication.',
+    ],
+    tags: ['Python', 'CNN-LSTM', 'SHAP', 'LIME', 'Scikit-learn', 'Pandas', 'Cybersecurity']
+  },
   {
     title: 'Alumni Management System',
     tech: 'MERN + Three.js',
     year: '2025',
+    type: 'app',
+    github: 'https://github.com/primexshade/alumni-management',
     description: [
-      'Built with JWT auth, role-based access, and optimized MongoDB schema design.',
-      'Uses Three.js for interactive visuals.',
-      'Includes alumni interaction flows and secure event posting.'
+      'Full-stack platform with JWT auth, role-based access, and optimized MongoDB schema design.',
+      'Three.js for interactive 3D visuals — alumni interaction flows and secure event posting.',
     ],
-    tags: ['Node.js', 'Express', 'MongoDB', 'JavaScript', 'JWT']
+    tags: ['Node.js', 'Express', 'MongoDB', 'React.js', 'Three.js', 'JWT']
   },
   {
-    title: 'Portfolio Website',
-    tech: 'MERN Stack',
-    year: '2025',
+    title: 'Code Wizards 2.0',
+    tech: 'Event — AI/GenAI Hackathon',
+    year: '2026',
+    type: 'leadership',
+    github: null,
     description: [
-      'Modern design with animations and resume integration.',
-      'Dynamic rendering, dark/light mode, responsive architecture.'
+      '24-hour national hackathon on AI and Generative AI — co-organized with ISTE, 100+ developers.',
+      'Full ownership: logistics, discipline policy, sponsor outreach, keynote coordination, and participant experience.',
+      'Partner event of GeeksforGeeks Campus Body SRMIST Delhi-NCR.',
     ],
-    tags: ['Node.js', 'Express', 'MongoDB', 'Tailwind', 'Bootstrap']
+    tags: ['Event Management', 'AI/GenAI', 'Leadership', 'GFG', 'ISTE', 'Hackathon']
   }
 ]
 
-// Achievements from Resume
-export const ACHIEVEMENTS = [
-  'President, GFG Student Chapter, 2024–25',
-  'Participated in Smart India Hackathon',
-  'Strong academics in SE, DBMS, AI, DSA, Networking',
-  'Conducted workshops on AWS, Web Development, AI'
+// ─── Leadership ───────────────────────────────────────────────────────────────
+export const LEADERSHIP = [
+  {
+    role: 'Chairperson & Campus Mantri',
+    org: 'GeeksforGeeks — SRMIST Delhi-NCR',
+    period: 'Jul 2025 — Present',
+    metric: '200+ students led',
+    accent: 'purple'
+  },
+  {
+    role: 'Code Wizards 2.0 Organizer',
+    org: 'GFG × ISTE — National Hackathon',
+    period: 'Apr 2026',
+    metric: '100+ developers, 24 hours',
+    accent: 'amber'
+  },
+  {
+    role: 'AeroChain Lead Organizer',
+    org: 'GeeksforGeeks — Blockchain Hackathon',
+    period: '2025',
+    metric: 'Full event ownership',
+    accent: 'teal'
+  },
+  {
+    role: 'Creative Team Lead',
+    org: 'Computer Society of India — SRMIST NCR',
+    period: 'Jan–Apr 2025',
+    metric: '4-month tenure',
+    accent: 'teal'
+  }
 ]
 
-// Education from Resume
+// ─── Achievements ─────────────────────────────────────────────────────────────
+export const ACHIEVEMENTS = [
+  'Chairperson, GFG SRMIST Delhi-NCR Chapter — Jul 2025 to present',
+  'Organized Code Wizards 2.0 — 24hr national AI hackathon, 100+ participants',
+  'Organized AeroChain — Solidity blockchain hackathon for aviation maintenance',
+  'Campus Mantri (Official GFG Representative) — appointed 2025–26 session',
+  'Conducted technical workshops on AWS, Web Development, and AI/ML',
+]
+
+// ─── Education ────────────────────────────────────────────────────────────────
 export const EDUCATION = {
-  degree: 'B.Tech – Computer Science & Engineering',
-  institution: 'SRM Institute of Science & Technology, NCR Campus',
-  period: '2023 — Present',
-  year: '3rd Year',
+  degree: 'B.Tech — Computer Science & Engineering',
+  institution: 'SRM Institute of Science & Technology, NCR Campus (Ghaziabad)',
+  period: '2023 — 2027',
+  year: '3rd Year (Final Year)',
   creditScore: '89/89'
 }
 
-// UI color constants to keep design consistent
+// ─── UI Colors ────────────────────────────────────────────────────────────────
 export const COLORS = {
   dark: {
     background: '#0D1117',
     text: '#C9D1D9',
     accent: '#2F81F7',
+    amber: '#EF9F27',
+    teal: '#1D9E75',
+    purple: '#7F77DD',
   },
   light: {
     background: '#F5F5F5',
@@ -95,11 +172,12 @@ export const COLORS = {
   },
 }
 
-// App routes for Navbar
+// ─── Navigation ───────────────────────────────────────────────────────────────
 export const NAV_LINKS = [
   { path: '/', label: 'Home' },
   { path: '/about', label: 'About' },
   { path: '/projects', label: 'Projects' },
+  { path: '/#leadership', label: 'Leadership' },
   { path: '/stats', label: 'Stats' },
   { path: '/contact', label: 'Contact' },
 ]
